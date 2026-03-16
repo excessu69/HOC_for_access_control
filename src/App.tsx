@@ -23,10 +23,6 @@ function App() {
     setCurrentUser({ roles: ["admin"] });
   };
 
-  const logout = (): void => {
-    setCurrentUser(null);
-  };
-
   return (
     <div style={{ padding: "20px", fontFamily: "Arial, sans-serif" }}>
       <h1>HOC withAuthorization</h1>
@@ -38,10 +34,6 @@ function App() {
 
         <button type="button" onClick={loginAsAdmin}>
           Войти как admin
-        </button>
-
-        <button type="button" onClick={logout}>
-          Выйти
         </button>
       </div>
 

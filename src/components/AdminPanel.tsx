@@ -1,20 +1,22 @@
-import type { CurrentUser } from "../types";
-
-interface AdminPanelProps {
-  currentUser?: CurrentUser | null;
-  title: string;
-}
-
 /**
  * Пример защищённого компонента.
  */
 
+import type { CurrentUser } from "../types";
+
+interface AdminPanelProps {
+  title: string;
+  currentUser?: CurrentUser | null;
+}
+
 function AdminPanel({ title, currentUser }: AdminPanelProps) {
   return (
-    <div>
-      <h2>{title}</h2>
-      <p>Админская панель</p>
-      <p>Роли пользователя: {currentUser?.roles.join(", ")}</p>
+    <div className="panel">
+      <h2 className="panel__title">{title}</h2>
+      <p className="panel__text">Добро пожаловать в админскую панель.</p>
+      <p className="panel__text">
+        Роли пользователя: {currentUser?.roles.join(", ")}
+      </p>
     </div>
   );
 }

@@ -3,7 +3,9 @@
  */
 
 function AccessDenied() {
-  return <div>У вас нет прав для просмотра этого раздела.</div>;
+  return (
+    <div className="denied">У вас нет прав для просмотра этого раздела.</div>
+  );
 }
 
 export default AccessDenied;
